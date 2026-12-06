@@ -1,6 +1,6 @@
 # aj2026w: homework repository
 
-**aj2026w (please replace with the course title)**, WU - Vienna University of Economics and Business, Winter term 2026, Rony G. Flatscher
+**Business Programming 2 (BP2)**, WU - Vienna University of Economics and Business, Winter semester 2026/27, Rony G. Flatscher
 
 This repository was created from the course template
 <https://github.com/orexx/aj2026w-template>. It holds your homework and project files.
